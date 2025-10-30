@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+Pipfile.lock
+
+# Database files
+*.db
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Byte-compiled files
+*.egg-info/
+dist/
+build/
+
+# Test and cache
+.pytest_cache/
+.cache/
+.coverage
+
+# FastAPI / Uvicorn
+*.pid
+
+# Misc
+*.bak
